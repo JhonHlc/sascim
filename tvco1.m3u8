@@ -1,8 +1,8 @@
 #EXTM3U
 #EXTINF:0,A&E Latin America
 http://138.121.15.230:9002/A&E/index.m3u8
-#EXTINF:0,AMC Latin America
-http://138.121.15.230:9002/AMC/index.m3u8
+#EXTINF:0,A&E Latin America test
+http://138.121.15.230:9002/A&E/index.m3u8
 #EXTINF:0,Animal Planet
 http://181.78.79.131:8000/play/a0po
 #EXTINF:0,Canal Capital 
