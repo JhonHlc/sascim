@@ -1,4 +1,5 @@
-#EXTINF:0,AMC Latin America
+#EXTM3U
+#EXTINF:24,AMC Latin America
 http://138.121.15.230:9002/AMC/index.m3u8
 #EXTINF:0,A&E Latin America 
 http://138.121.15.230:9002/A&E/index.m3u8
