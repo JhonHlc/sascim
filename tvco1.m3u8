@@ -1,7 +1,5 @@
 #EXTM3U
-#EXTINF:24,AMC Latin America
-http://138.121.15.230:9002/AMC/index.m3u8
-#EXTINF:0,A&E Latin America 
+#EXTINF:0,A&E Latin America 1
 http://138.121.15.230:9002/A&E/index.m3u8
 #EXTINF:0,Animal Planet
 http://181.78.79.131:8000/play/a0po
@@ -10,7 +8,7 @@ http://138.121.15.230:9002/CANAL-CAPITAL/index.m3u8
 #EXTINF:0,Caracol HD2
 http://181.78.14.26:4000/play/a00d/index.m3u8
 #EXTINF:0,Caracol TV
-http://181.78.17.228:8081/CARACOL-HD/index.m3u8
+http://190.61.47.54:8000/play/a01e/index.m3u8
 #EXTINF:0,Citytv Bogota 
 http://138.121.15.230:9002/CITY-TV/index.m3u8
 #EXTINF:0,Chilevision 
@@ -19,22 +17,16 @@ http://181.78.79.131:8000/play/a0r0
 http://181.78.79.131:8000/play/a0p3
 #EXTINF:0,Disney Channel Latin America Center 
 http://181.78.8.199:8000/play/a0dn/index.m3u8
-#EXTINF:0,Discovery Channel
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
-#EXTINF:0,Discovery Home and Health
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 #EXTINF:0,Discovery Science
 http://181.78.79.131:8000/play/a0pb
 #EXTINF:0,Discovery Turbo
 http://181.78.79.131:8000/play/a0p8
 #EXTINF:0,Discovery World
 http://181.78.79.131:8000/play/a0n8
-#EXTINF:0,E! Latin America
-http://38.134.250.110:8000/play/a00x/index.m3u8
+#EXTINF:0,E! Latin America Mexico (720p) cambiar
+http://72.1.184.5:8089/play/a05d/index.m3u8
 #EXTINF:0,El Gourmet 
 http://138.121.15.230:9002/EL-GOURMET/index.m3u8
-#EXTINF:0,ENT Family Movies
-https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:0,ESPN
 http://181.78.79.131:8000/play/a0s7
 #EXTINF:0,ESPN 2 
@@ -59,16 +51,8 @@ https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
 http://72.1.184.5:8089/play/a05i/index.m3u8
 #EXTINF:0,History 2 Latin America 
 http://138.121.15.230:9002/HISTORY-2/index.m3u8
-#EXTINF:0,HBO Latin America
-https://streaming.onnethn.com/HBO/playlist.m3u8
-#EXTINF:0,HBO 2 Latin America
-http://45.171.64.30:6060/play/a00i/index.m3u8
-#EXTINF:0,HBO Family Latin America
-http://45.171.64.30:6060/play/a00k/index.m3u8
 #EXTINF:0,HBO Xtreme
 http://181.78.79.131:8000/play/a0qy
-#EXTINF:0,Hogar TV
-http://181.78.211.244:8005/play/a06w/index.m3u8
 #EXTINF:0,La Kalle (720p)
 https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
 #EXTINF:0,Las Estrellas 
@@ -106,13 +90,11 @@ https://vdochile.com:3864/stream/play.m3u8
 #EXTINF:0,Space
 http://181.78.79.131:8000/play/a0q2
 #EXTINF:0,Señal Colombia
-http://138.121.15.230:9002/SENAL-COLOMBIA/index.m3u8
+http://190.61.47.54:8000/play/a00w/index.m3u8
 #EXTINF:0,Star Channel
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
+http://190.61.47.54:8000/play/a035/index.m3u8
 #EXTINF:0,TNT Novelas 
 http://190.93.224.42/TNT-NOVELAS/index.m3u8
-#EXTINF:0,TLnovelas
-http://138.121.15.230:9002/TELENOVELAS/index.m3u8
 #EXTINF:0,Totalmusic 2000s (720p)
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:0,Totalmusic 80s (720p)
@@ -129,3 +111,5 @@ https://d1cj21il6keqa2.cloudfront.net/playlist.m3u8
 http://181.78.79.131:8000/play/a0pz
 #EXTINF:0,Win Sports 
 http://190.217.66.92:8000/play/a0fh/index.m3u8
+#EXTINF:0,Caracol TV  quitar
+http://181.78.17.228:8081/CARACOL-HD/index.m3u8
