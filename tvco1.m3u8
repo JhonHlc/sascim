@@ -1,131 +1,131 @@
 #EXTM3U
-#EXTINF:-1,AMC Latin America
+#EXTINF:0,AMC Latin America
 http://138.121.15.230:9002/AMC/index.m3u8
-#EXTINF:-1,A&E Latin America
+#EXTINF:0,A&E Latin America
 http://138.121.15.230:9002/A&E/index.m3u8
-#EXTINF:-1,Animal Planet
+#EXTINF:0,Animal Planet
 http://181.78.79.131:8000/play/a0po
-#EXTINF:-1,Canal Capital
+#EXTINF:0,Canal Capital
 http://138.121.15.230:9002/CANAL-CAPITAL/index.m3u8
-#EXTINF:-1,Caracol HD2
+#EXTINF:0,Caracol HD2
 http://181.78.14.26:4000/play/a00d/index.m3u8
-#EXTINF:-1,Caracol TV
+#EXTINF:0,Caracol TV
 http://181.78.17.228:8081/CARACOL-HD/index.m3u8
-#EXTINF:-1,Citytv Bogota
+#EXTINF:0,Citytv Bogota
 http://138.121.15.230:9002/CITY-TV/index.m3u8
-#EXTINF:-1,Chilevision
+#EXTINF:0,Chilevision
 http://181.78.79.131:8000/play/a0r0
-#EXTINF:-1,CNN en Español
+#EXTINF:0,CNN en Español
 http://181.78.79.131:8000/play/a0p3
-#EXTINF:-1,Disney Channel Latin America Center
+#EXTINF:0,Disney Channel Latin America Center
 http://181.78.8.199:8000/play/a0dn/index.m3u8
-#EXTINF:-1,Discovery Channel
+#EXTINF:0,Discovery Channel
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
-#EXTINF:-1,Discovery Home and Health
+#EXTINF:0,Discovery Home and Health
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
-#EXTINF:-1,Discovery Science
+#EXTINF:0,Discovery Science
 http://181.78.79.131:8000/play/a0pb
-#EXTINF:-1,Discovery Turbo
+#EXTINF:0,Discovery Turbo
 http://181.78.79.131:8000/play/a0p8
-#EXTINF:-1,Discovery World
+#EXTINF:0,Discovery World
 http://181.78.79.131:8000/play/a0n8
-#EXTINF:-1,E! Latin America
+#EXTINF:0,E! Latin America
 http://38.134.250.110:8000/play/a00x/index.m3u8
-#EXTINF:-1,El Gourmet
+#EXTINF:0,El Gourmet
 http://138.121.15.230:9002/EL-GOURMET/index.m3u8
-#EXTINF:-1,ENT Family Movies
+#EXTINF:0,ENT Family Movies
 https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1,ESPN
+#EXTINF:0,ESPN
 http://181.78.79.131:8000/play/a0s7
-#EXTINF:-1,ESPN 2
+#EXTINF:0,ESPN 2
 http://181.78.79.131:8000/play/a0qj
-#EXTINF:-1,ESPN 3
+#EXTINF:0,ESPN 3
 http://181.78.79.131:8000/play/a0s6
-#EXTINF:-1,ESPN 4
+#EXTINF:0,ESPN 4
 http://181.78.79.131:8000/play/a0s9
-#EXTINF:-1,ESPN 5
+#EXTINF:0,ESPN 5
 http://181.78.79.131:8000/play/a0s5
-#EXTINF:-1,ESPN 6
+#EXTINF:0,ESPN 6
 http://181.78.79.131:8000/play/a0s3
-#EXTINF:-1,ESPN 7
+#EXTINF:0,ESPN 7
 http://181.78.79.131:8000/play/a0s8
-#EXTINF:-1,ESPN Premium
+#EXTINF:0,ESPN Premium
 http://181.78.79.131:8000/play/a0r2
-#EXTINF:-1,Fox Deportes (720p)
+#EXTINF:0,Fox Deportes (720p)
 http://23.237.104.106:8080/USA_FOX_DEPORTES/index.m3u8
-#EXTINF:-1,France 24 Español
+#EXTINF:0,France 24 Español
 https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
-#EXTINF:-1,FX Latin America South (720p)
+#EXTINF:0,FX Latin America South (720p)
 http://72.1.184.5:8089/play/a05i/index.m3u8
-#EXTINF:-1,History 2 Latin America
+#EXTINF:0,History 2 Latin America
 http://138.121.15.230:9002/HISTORY-2/index.m3u8
-#EXTINF:-1,HBO Latin America
+#EXTINF:0,HBO Latin America
 https://streaming.onnethn.com/HBO/playlist.m3u8
-#EXTINF:-1,HBO 2 Latin America
+#EXTINF:0,HBO 2 Latin America
 http://45.171.64.30:6060/play/a00i/index.m3u8
-#EXTINF:-1,HBO Family Latin America
+#EXTINF:0,HBO Family Latin America
 http://45.171.64.30:6060/play/a00k/index.m3u8
-#EXTINF:-1,HBO Xtreme
+#EXTINF:0,HBO Xtreme
 http://181.78.79.131:8000/play/a0qy
-#EXTINF:-1,Hogar TV
+#EXTINF:0,Hogar TV
 http://181.78.211.244:8005/play/a06w/index.m3u8
-#EXTINF:-1,La Kalle (720p)
+#EXTINF:0,La Kalle (720p)
 https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
-#EXTINF:-1,Las Estrellas
+#EXTINF:0,Las Estrellas
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
-#EXTINF:-1,Latina
+#EXTINF:0,Latina
 http://190.93.224.42/LATINA/index.m3u8
-#EXTINF:-1,Lifetime Latin America
+#EXTINF:0,Lifetime Latin America
 http://138.121.15.230:9002/LIFETIME/index.m3u8
-#EXTINF:-1,MTV
+#EXTINF:0,MTV
 http://181.78.79.131:8000/play/a0nc
-#EXTINF:-1,MTV Biggest Pop
+#EXTINF:0,MTV Biggest Pop
 https://jmp2.uk/plu-6047fabfce6e8e00070bcc9f.m3u8
-#EXTINF:-1,MTV Rocks
+#EXTINF:0,MTV Rocks
 https://jmp2.uk/plu-66a01b52a4ee27000808ea36.m3u8
-#EXTINF:-1,Nickelodeon
+#EXTINF:0,Nickelodeon
 http://181.78.79.131:8000/play/a0qm
-#EXTINF:-1,National Geographic
+#EXTINF:0,National Geographic
 http://138.121.15.230:9002/NAT-GEO/index.m3u8
-#EXTINF:-1,NOW News Spanish
+#EXTINF:0,NOW News Spanish
 https://live.nowtelly.com/now_spanish/live/playlist.m3u8
-#EXTINF:-1,NTN24 (576p)
+#EXTINF:0,NTN24 (576p)
 http://181.78.8.199:8000/play/a0a6/index.m3u8
-#EXTINF:-1,Nuestra Tele Internacional (720p)
+#EXTINF:0,Nuestra Tele Internacional (720p)
 http://170.238.200.199/nuestra-tele/index.m3u8
-#EXTINF:-1,RCN
+#EXTINF:0,RCN
 http://181.78.17.228:8081/RCN-HD/index.m3u8
-#EXTINF:-1,RCN HD2
+#EXTINF:0,RCN HD2
 http://181.78.14.26:4000/play/a07m/index.m3u8
-#EXTINF:-1,RCN Novelas
+#EXTINF:0,RCN Novelas
 https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8
-#EXTINF:-1,Retro Music Television (360p)
+#EXTINF:0,Retro Music Television (360p)
 https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
-#EXTINF:-1,Retromusica Television Chile (720p)
+#EXTINF:0,Retromusica Television Chile (720p)
 https://vdochile.com:3864/stream/play.m3u8
-#EXTINF:-1,Space
+#EXTINF:0,Space
 http://181.78.79.131:8000/play/a0q2
-#EXTINF:-1,Señal Colombia
+#EXTINF:0,Señal Colombia
 http://138.121.15.230:9002/SENAL-COLOMBIA/index.m3u8
-#EXTINF:-1,Star Channel
+#EXTINF:0,Star Channel
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
-#EXTINF:-1,TNT Novelas
+#EXTINF:0,TNT Novelas
 http://190.93.224.42/TNT-NOVELAS/index.m3u8
-#EXTINF:-1,TLnovelas
+#EXTINF:0,TLnovelas
 http://138.121.15.230:9002/TELENOVELAS/index.m3u8
-#EXTINF:-1,Totalmusic 2000s (720p)
+#EXTINF:0,Totalmusic 2000s (720p)
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1,Totalmusic 80s (720p)
+#EXTINF:0,Totalmusic 80s (720p)
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1,Totalmusic Dance (720p)
+#EXTINF:0,Totalmusic Dance (720p)
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1,Univision Latin America
+#EXTINF:0,Univision Latin America
 http://138.121.15.230:9002/UNIVISION/index.m3u8
-#EXTINF:-1,Universal Channel HD
+#EXTINF:0,Universal Channel HD
 http://181.78.79.131:8000/play/a0mw
-#EXTINF:-1,Vevo '90s & '00s
+#EXTINF:0,Vevo '90s & '00s
 https://d1cj21il6keqa2.cloudfront.net/playlist.m3u8
-#EXTINF:-1,Warner
+#EXTINF:0,Warner
 http://181.78.79.131:8000/play/a0pz
-#EXTINF:-1,Win Sports
+#EXTINF:0,Win Sports
 http://190.217.66.92:8000/play/a0fh/index.m3u8
