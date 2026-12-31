@@ -35,6 +35,8 @@ http://38.134.250.110:8000/play/a00x/index.m3u8
 http://138.121.15.230:9002/EL-GOURMET/index.m3u8
 #EXTINF:0,ENT Family Movies
 https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:0,ENT Comedy
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:0,ESPN
 http://181.78.79.131:8000/play/a0s7
 #EXTINF:0,ESPN 2
@@ -51,19 +53,15 @@ http://181.78.79.131:8000/play/a0s3
 http://181.78.79.131:8000/play/a0s8
 #EXTINF:0,ESPN Premium
 http://181.78.79.131:8000/play/a0r2
-#EXTINF:0,Fox Deportes (720p)
-http://23.237.104.106:8080/USA_FOX_DEPORTES/index.m3u8
 #EXTINF:0,France 24 Español
 https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
-#EXTINF:0,FX Latin America South (720p)
-http://72.1.184.5:8089/play/a05i/index.m3u8
-#EXTINF:0,History 2 Latin America
-http://138.121.15.230:9002/HISTORY-2/index.m3u8
+#EXTINF:0,FX Latin America
+http://190.93.224.42/FX/index.m3u8
 #EXTINF:0,HBO Latin America
 https://streaming.onnethn.com/HBO/playlist.m3u8
-#EXTINF:0,HBO 2 Latin America
+#EXTINF:0,HBO 2 Latin America xx
 http://45.171.64.30:6060/play/a00i/index.m3u8
-#EXTINF:0,HBO Family Latin America
+#EXTINF:0,HBO Family Latin America xx
 http://45.171.64.30:6060/play/a00k/index.m3u8
 #EXTINF:0,HBO Xtreme
 http://181.78.79.131:8000/play/a0qy
@@ -77,12 +75,8 @@ https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 http://190.93.224.42/LATINA/index.m3u8
 #EXTINF:0,Lifetime Latin America
 http://138.121.15.230:9002/LIFETIME/index.m3u8
-#EXTINF:0,MTV
-http://181.78.79.131:8000/play/a0nc
 #EXTINF:0,MTV Biggest Pop
 https://jmp2.uk/plu-6047fabfce6e8e00070bcc9f.m3u8
-#EXTINF:0,MTV Rocks
-https://jmp2.uk/plu-66a01b52a4ee27000808ea36.m3u8
 #EXTINF:0,Nickelodeon
 http://181.78.79.131:8000/play/a0qm
 #EXTINF:0,National Geographic
@@ -103,12 +97,8 @@ https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8
 https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
 #EXTINF:0,Retromusica Television Chile (720p)
 https://vdochile.com:3864/stream/play.m3u8
-#EXTINF:0,Space
-http://181.78.79.131:8000/play/a0q2
 #EXTINF:0,Señal Colombia
 http://138.121.15.230:9002/SENAL-COLOMBIA/index.m3u8
-#EXTINF:0,Star Channel
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
 #EXTINF:0,TNT Novelas
 http://190.93.224.42/TNT-NOVELAS/index.m3u8
 #EXTINF:0,TLnovelas
@@ -117,8 +107,6 @@ http://138.121.15.230:9002/TELENOVELAS/index.m3u8
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:0,Totalmusic 80s (720p)
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:0,Totalmusic Dance (720p)
-https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:0,Univision Latin America
 http://138.121.15.230:9002/UNIVISION/index.m3u8
 #EXTINF:0,Universal Channel HD
@@ -127,5 +115,3 @@ http://181.78.79.131:8000/play/a0mw
 https://d1cj21il6keqa2.cloudfront.net/playlist.m3u8
 #EXTINF:0,Warner
 http://181.78.79.131:8000/play/a0pz
-#EXTINF:0,Win Sports
-http://190.217.66.92:8000/play/a0fh/index.m3u8
